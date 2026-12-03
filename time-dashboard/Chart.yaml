@@ -5,7 +5,7 @@ type: application
 version: 0.1.0
 # Tracks the published ghcr.io/jvhaarst/time_dashboard image tag.
 # Renovate bumps this automatically when a new image is released.
-appVersion: "2.4.31"
+appVersion: "2.4.33"
 keywords:
   - ntp
   - chrony
